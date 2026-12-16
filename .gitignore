@@ -1,0 +1,76 @@
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.next/
+.turbo/
+coverage/
+
+# Local databases and runtime state
+*.sqlite
+*.sqlite3
+*.db
+postgres-data/
+redis-data/
+.pgdata/
+
+# Private or user-provided knowledge corpus; use synthetic fixtures in Git
+private_data/
+local_data/
+uploads/
+corpus_private/
+
+# Logs, traces and local runtime output
+*.log
+logs/
+traces/
+.tmp/
+tmp/
+
+# Evaluation outputs can contain prompts, source excerpts or sensitive run data.
+# Commit only intentionally sanitized, approved benchmark fixtures/reports.
+evaluation/runs/
+evaluation/artifacts/
+reports/private/
+
+# Model and embedding artifacts
+models/
+checkpoints/
+*.safetensors
+*.gguf
+*.onnx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Paseo machine-local state only. Keep the portable agents/*.md instructions tracked.
+.paseo/local/
+.paseo/state/
